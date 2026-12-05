@@ -1,0 +1,21 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_cookiejar_concurrent_access (test_core.CoreTests.test_cookiejar_concurrent_access) ... ok
+test_invalid_url_classification (test_core.CoreTests.test_invalid_url_classification) ... ok
+test_rate_limiter_rejects_zero (test_core.CoreTests.test_rate_limiter_rejects_zero) ... ok
+test_rate_limiter_thread_safe_slots (test_core.CoreTests.test_rate_limiter_thread_safe_slots) ... ok
+test_sqlite_memory_persists (test_core.CoreTests.test_sqlite_memory_persists) ... ok
+test_tls_verification_enabled (test_core.CoreTests.test_tls_verification_enabled) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.032s
+
+OK
